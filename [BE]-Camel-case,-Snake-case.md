@@ -62,7 +62,7 @@ public class CardRequest {
 }
 ```
 - @JsonName 를 사용하여 스네이크 케이스로 들어온 request body도 문제없이 처리
-<img src="https://user-images.githubusercontent.com/55780251/163431342-c8af2d32-0ec1-495e-bf2d-7a047b983017.jpg" width=30%>
+<img src="https://user-images.githubusercontent.com/55780251/163431342-c8af2d32-0ec1-495e-bf2d-7a047b983017.jpg" width=40%>
 
 
 > ObjectMapper 구성
@@ -89,4 +89,4 @@ assertEquals("Chan", user.getLastName());
   - Snake case  : user_id
 
 - @JsonName 를 사용하여 케밥 케이스로 들어온 request body도 문제없이 처리
-<img src="https://user-images.githubusercontent.com/55780251/163431338-bd643d7d-3829-484e-9093-21aa140f85c9.jpg" width=30%>
+<img src="https://user-images.githubusercontent.com/55780251/163431338-bd643d7d-3829-484e-9093-21aa140f85c9.jpg" width=40%>
